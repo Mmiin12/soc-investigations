@@ -61,7 +61,7 @@ Checked endpoint `Dylan` to see if the phishing site was actually opened.
 ### 5. Terminal history
 Looked at command lines around `23:26` to see what ran after the browser visit.
 
-![Endpoint Terminal History](05-endpoint-dylan-terminal-history.jpg)
+![Endpoint Terminal History](05-endpoint-dylan-terminal-history.png)
 
 - **In the screenshot:** Three commands between `Mar 13 2025 23:26:19` and `23:26:32` running `PowerShell.exe` / `powershell.exe` (`-w 1`, `-replace` string building `mshta.exe` with `https://overcoatpassably.shop/Z8UZbPyVpGfdRS/maloy.mp4`, and `"I am not a robot - reCAPTCHA Verification ID: 3824"`).
 - **My take:** That fake reCAPTCHA text combined with PowerShell and `mshta.exe` hitting `overcoatpassably.shop` lines up cleanly with ClickFix behavior.
