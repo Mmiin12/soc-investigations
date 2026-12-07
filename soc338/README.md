@@ -69,7 +69,7 @@ Looked at command lines around `23:26` to see what ran after the browser visit.
 ### 6. Processes
 Checked the process list on `Dylan` to see PIDs, parent processes, and timing.
 
-![Endpoint Process Tree](06-endpoint-dylan-processes.jpg)
+![Endpoint Process Tree](06-endpoint-dylan-processes.png)
 
 - **In the screenshot:** `chrome.exe` (PID `5188`, parent `explorer.exe`), `powershell.exe` (PID `624`, parent `explorer.exe` at `23:26:31`; PID `7308`, parent `powershell.exe` at `23:26:32`), and `mshta.exe` (PID `7284`, parent `powershell.exe` at `23:26:20`).
 - **My take:** Seeing `powershell.exe` and `mshta.exe` active right around `23:26` shows script/lolbin execution happened on the machine, not just a page load.
